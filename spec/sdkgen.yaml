@@ -1,7 +1,7 @@
 version: v1alpha1
 source:
   uri: openapi.yaml
-  sha256: d49dda786def31a8aa03b1fbc3de244459b35ee7aa4c859976d8a7d01bbc8f5d
+  sha256: f931394f3d4e8c534f249533b88802f361a990a34a1568b63ba929bd685e9e1a
   acquisition:
     mode: local
     offline: true
